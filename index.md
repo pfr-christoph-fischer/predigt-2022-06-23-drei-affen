@@ -10,7 +10,7 @@ series: Trinitatiszeit 2022
 summary: "Es gibt nichts, was wir noch wissen müssten. Gott hat uns als Botschafter seines Reichs berufen: Gerechtigkeit, Friede und Freude. Was es braucht, sind Menschen, die sich nicht zum Affen machen. Sondern hinsehen, hinhören und handeln."
 source: pfarrplaner
 source_id: "288@www.pfarrplaner.de"
-cover: cover.jpg
+cover: drei-affen.jpg
 cover_alt: "Titelbild zur Predigt \"Drei Affen\"."
 legacy_id: 288
 events:
